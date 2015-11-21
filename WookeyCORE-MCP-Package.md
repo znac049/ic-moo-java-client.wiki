@@ -20,9 +20,21 @@ As ever, if you spot any errors or omissions, please let us know.
 ### getobj ###
 `$#$dns-uk-org-wookey-core-getobj (objnum)`
 
+### getprop ###
+`$#$dns-uk-org-wookey-core-getprop (objnum, propname)`
+
+### getverb ###
+`$#$dns-uk-org-wookey-core-getverb (objnum, verbname)`
+
 ## S->C ##
 ### info ###
 `$#$dns-uk-org-wookey-core-info` (maxobj, playerobj)
 
 ### obj ###
 `$#$dns-uk-org-wookey-core-obj (name, objnum, properties*, verbs*, parents*)`
+
+### prop ###
+`$#$dns-uk-org-wookey-core-prop (name, objnum, owner, perms)`
+
+### verb ###
+`$#$dns-uk-org-wookey-core-verb (name, objnum, owner, perms, direct, preposition, indirect)`
